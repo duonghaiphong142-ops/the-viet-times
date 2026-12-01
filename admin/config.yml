@@ -73,7 +73,7 @@ collections:
       - { label: "Ngày giờ đăng", name: ngay, widget: datetime, format: "YYYY-MM-DDTHH:mm:ssZ", date_format: "DD/MM/YYYY", time_format: "HH:mm" }
       - { label: "Ảnh đại diện", name: anh, widget: image, required: false, hint: "Ảnh ngang, nên rộng từ 1200px" }
       - { label: "Chú thích ảnh đại diện", name: chu_thich_anh, widget: string, required: false }
-      - { label: "Ảnh phụ (chèn sau đoạn thứ 3)", name: anh_phu, widget: image, required: false }
+      - { label: "Ảnh phụ tự động (chèn sau đoạn thứ 3, không bắt buộc)", name: anh_phu, widget: image, required: false, hint: "Muốn đặt ảnh ở vị trí khác thì để trống ô này và chèn ảnh thẳng trong phần Nội dung" }
       - { label: "Chú thích ảnh phụ", name: chu_thich_anh_phu, widget: string, required: false }
       - { label: "Đưa lên Tiêu điểm (khối ảnh lớn đầu trang)", name: tieu_diem, widget: boolean, default: false }
       - { label: "Là bài Phóng sự (dải ảnh lớn giữa trang)", name: phong_su, widget: boolean, default: false }
@@ -84,7 +84,7 @@ collections:
         default: "Không"
         options: ["Không", "Video", "Ảnh", "Infographic", "Longform"]
       - { label: "Đánh dấu là Bài mẫu", name: bai_mau, widget: boolean, default: false, hint: "Bài mẫu hiện nhãn 'Bài mẫu'. Bài thật để tắt." }
-      - { label: "Nội dung", name: body, widget: markdown, hint: "Dùng Tiêu đề 2 cho tiêu đề phụ, Trích dẫn cho câu nói nổi bật." }
+      - { label: "Nội dung", name: body, widget: markdown, hint: "Chèn ảnh: bấm nút + rồi chọn Image (Ảnh), điền Title để làm chú thích dưới ảnh. Dùng Tiêu đề 2 cho tiêu đề phụ, Trích dẫn cho câu nói nổi bật." }
 
   - name: cai_dat
     label: Cài đặt

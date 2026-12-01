@@ -11,6 +11,13 @@ marked.use({ gfm: true, breaks: false });
 // Không cho chèn HTML thô từ bài viết: chỉ dùng cú pháp Markdown.
 const renderer = new marked.Renderer();
 renderer.html = (t) => '';
+// Ảnh chèn trong nội dung: hiển thị thành khung ảnh có chú thích (lấy từ Tiêu đề, nếu trống thì lấy Mô tả)
+renderer.image = (href, title, text) => {
+  const src = String(href || '');
+  if (/^\s*(javascript|data|vbscript):/i.test(src)) return '';
+  const cap = title || text || '';
+  return `<figure class="inl"><img src="${esc(src)}" alt="${esc(text || '')}" loading="lazy">${cap ? `<figcaption>${esc(cap)}</figcaption>` : ''}</figure>`;
+};
 marked.use({ renderer });
 
 const strip = (h) => h.replace(/<[^>]+>/g, ' ').replace(/&[a-z#0-9]+;/gi, ' ').replace(/\s+/g, ' ').trim();
@@ -24,6 +31,7 @@ for (const f of files) {
   if (d.nhap === true) continue; // bài nháp không xuất bản
   if (!d.title) { console.warn('Bỏ qua (thiếu tiêu đề):', f); continue; }
   let html = marked.parse(content || '');
+  html = html.replace(/<p>\s*(<figure class="inl">[\s\S]*?<\/figure>)\s*<\/p>/g, '$1');
   html = html.replace(/(href|src)="\s*(javascript|data|vbscript):[^"]*"/gi, '$1="#"');
   // Chèn ảnh phụ sau đoạn văn thứ 3 (nếu có)
   if (d.anh_phu) {
