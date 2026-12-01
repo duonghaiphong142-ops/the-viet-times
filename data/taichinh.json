@@ -1,0 +1,146 @@
+{
+  "cap_nhat": "01/12/2026",
+  "bang": [
+    {
+      "ten": "Giá vàng",
+      "noi_bat": {
+        "nhan": "Vàng miếng SJC bán ra",
+        "so": "135,7 triệu",
+        "phu": "đồng/lượng · mua vào 131,2 triệu",
+        "xu_huong": "khong"
+      },
+      "cot": [
+        "Loại",
+        "Mua vào",
+        "Bán ra"
+      ],
+      "dong": [
+        {
+          "a": "SJC 1L–1kg",
+          "b": "131.200",
+          "c": "135.700",
+          "xu_huong": "khong"
+        },
+        {
+          "a": "SJC 5 chỉ",
+          "b": "131.200",
+          "c": "135.720",
+          "xu_huong": "khong"
+        },
+        {
+          "a": "SJC 0,5–2 chỉ",
+          "b": "131.200",
+          "c": "135.730",
+          "xu_huong": "khong"
+        },
+        {
+          "a": "Nhẫn 1–5 chỉ",
+          "b": "131.000",
+          "c": "135.500",
+          "xu_huong": "khong"
+        },
+        {
+          "a": "Nhẫn 0,3–0,5 chỉ",
+          "b": "131.000",
+          "c": "135.600",
+          "xu_huong": "khong"
+        },
+        {
+          "a": "Thế giới",
+          "b": "3.612 USD",
+          "c": "▼ 1,22%",
+          "xu_huong": "giam"
+        }
+      ],
+      "ghi_chu": "Đơn vị: nghìn đồng/lượng; nhẫn là nhẫn SJC 99,99%. Vàng thế giới 3.612,06 USD/ounce, giảm 44,61 USD. Giá SJC tại TP.HCM, cập nhật 8:00 ngày 01/12/2026. Nguồn: SJC qua webgia.com."
+    },
+    {
+      "ten": "Tỷ giá",
+      "noi_bat": {
+        "nhan": "USD tại Vietcombank, bán ra",
+        "so": "26.030",
+        "phu": "đồng · mua chuyển khoản 25.650",
+        "xu_huong": "khong"
+      },
+      "cot": [
+        "Ngoại tệ",
+        "Mua CK",
+        "Bán ra"
+      ],
+      "dong": [
+        {
+          "a": "USD",
+          "b": "25.650",
+          "c": "26.030",
+          "xu_huong": "khong"
+        },
+        {
+          "a": "EUR",
+          "b": "27.782,68",
+          "c": "28.955,70",
+          "xu_huong": "khong"
+        },
+        {
+          "a": "AUD",
+          "b": "16.874,60",
+          "c": "17.415,48",
+          "xu_huong": "khong"
+        },
+        {
+          "a": "CAD",
+          "b": "17.835,25",
+          "c": "18.406,93",
+          "xu_huong": "khong"
+        }
+      ],
+      "ghi_chu": "Đơn vị: đồng. Tỷ giá Vietcombank áp dụng ngày 01/12/2026 (niêm yết 18:55 ngày 30/11). Mua tiền mặt USD: 25.620. Nguồn: Vietcombank qua webgia.com."
+    },
+    {
+      "ten": "Chứng khoán",
+      "noi_bat": {
+        "nhan": "VN-Index đóng cửa",
+        "so": "1.676,07",
+        "phu": "▲ 23,43 điểm (+1,42%)",
+        "xu_huong": "tang"
+      },
+      "cot": [
+        "Chỉ số",
+        "Điểm",
+        "+/-"
+      ],
+      "dong": [
+        {
+          "a": "VN-Index",
+          "b": "1.676,07",
+          "c": "▲ 1,42%",
+          "xu_huong": "tang"
+        },
+        {
+          "a": "VN30",
+          "b": "1.785,42",
+          "c": "▲ 1,36%",
+          "xu_huong": "tang"
+        },
+        {
+          "a": "GTGD HoSE",
+          "b": "12.753 tỷ",
+          "c": "▲ 18,4%",
+          "xu_huong": "tang"
+        },
+        {
+          "a": "KL HoSE",
+          "b": "606 tr cp",
+          "c": "",
+          "xu_huong": "khong"
+        },
+        {
+          "a": "Tăng/giảm",
+          "b": "168/134",
+          "c": "",
+          "xu_huong": "khong"
+        }
+      ],
+      "ghi_chu": "Phiên 01/12/2026. VN30 tăng 23,95 điểm. GTGD: giá trị giao dịch; KL: khối lượng khớp; tăng/giảm: số mã trên HoSE. Nguồn: HoSE qua báo Nhân Dân, Thời báo Tài chính, 24h."
+    }
+  ]
+}

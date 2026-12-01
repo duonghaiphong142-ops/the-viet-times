@@ -1,0 +1,170 @@
+# ================================================================
+#  CẤU HÌNH TRANG QUẢN TRỊ THE VIET TIMES (Decap CMS)
+#  Kho GitHub chứa bài viết
+# ================================================================
+backend:
+  name: github
+  repo: duonghaiphong142-ops/the-viet-times
+  branch: main
+  commit_messages:
+    create: "Thêm bài: {{slug}}"
+    update: "Sửa bài: {{slug}}"
+    delete: "Xóa bài: {{slug}}"
+    uploadMedia: "Tải ảnh: {{path}}"
+    deleteMedia: "Xóa ảnh: {{path}}"
+
+locale: vi
+site_url: https://theviettimes.netlify.app
+display_url: https://theviettimes.netlify.app
+logo_url: /img/logo.png
+
+# Ảnh tải lên được lưu ở img/uploads
+media_folder: img/uploads
+public_folder: img/uploads
+
+# Bật quy trình Nháp -> Chờ duyệt -> Sẵn sàng (bỏ dòng này nếu muốn bấm Đăng là lên ngay)
+publish_mode: editorial_workflow
+
+slug:
+  encoding: ascii
+  clean_accents: true
+  sanitize_replacement: "-"
+
+collections:
+  - name: bai_viet
+    label: Bài viết
+    label_singular: Bài viết
+    folder: content/bai-viet
+    create: true
+    delete: true
+    slug: "{{slug}}"
+    extension: md
+    format: frontmatter
+    summary: "{{title}} · {{ngay | date('DD/MM/YYYY HH:mm')}}"
+    sortable_fields: ["ngay", "title", "chuyen_muc"]
+    view_filters:
+      - { label: "Tiêu điểm", field: tieu_diem, pattern: true }
+      - { label: "Bài mẫu", field: bai_mau, pattern: true }
+    view_groups:
+      - { label: "Chuyên mục", field: chuyen_muc }
+    fields:
+      - { label: "Tiêu đề", name: title, widget: string }
+      - { label: "Sapo (tóm tắt in đậm đầu bài)", name: sapo, widget: text }
+      - label: "Chuyên mục"
+        name: chuyen_muc
+        widget: select
+        default: xa-hoi
+        options:
+          - { label: "Xã hội", value: xa-hoi }
+          - { label: "Kinh tế", value: kinh-te }
+          - { label: "Địa ốc", value: dia-oc }
+          - { label: "Sức khỏe", value: suc-khoe }
+          - { label: "Thế giới", value: the-gioi }
+          - { label: "Giới trẻ", value: gioi-tre }
+          - { label: "Pháp luật", value: phap-luat }
+          - { label: "Thể thao", value: the-thao }
+          - { label: "Xe", value: xe }
+          - { label: "Văn hóa", value: van-hoa }
+          - { label: "Giải trí", value: giai-tri }
+          - { label: "Giáo dục", value: giao-duc }
+          - { label: "Khoa học", value: khoa-hoc }
+      - { label: "Chuyên mục con", name: chuyen_muc_con, widget: string, required: false, hint: "Ví dụ: Bóng đá, Thị trường, Tuyển sinh…" }
+      - { label: "Tác giả", name: tac_gia, widget: string }
+      - { label: "Ngày giờ đăng", name: ngay, widget: datetime, format: "YYYY-MM-DDTHH:mm:ssZ", date_format: "DD/MM/YYYY", time_format: "HH:mm" }
+      - { label: "Ảnh đại diện", name: anh, widget: image, required: false, hint: "Ảnh ngang, nên rộng từ 1200px" }
+      - { label: "Chú thích ảnh đại diện", name: chu_thich_anh, widget: string, required: false }
+      - { label: "Ảnh phụ (chèn sau đoạn thứ 3)", name: anh_phu, widget: image, required: false }
+      - { label: "Chú thích ảnh phụ", name: chu_thich_anh_phu, widget: string, required: false }
+      - { label: "Đưa lên Tiêu điểm (khối ảnh lớn đầu trang)", name: tieu_diem, widget: boolean, default: false }
+      - { label: "Là bài Phóng sự (dải ảnh lớn giữa trang)", name: phong_su, widget: boolean, default: false }
+      - { label: "Là bài Góc nhìn / bình luận", name: goc_nhin, widget: boolean, default: false }
+      - label: "Hiện trong Multimedia"
+        name: multimedia
+        widget: select
+        default: "Không"
+        options: ["Không", "Video", "Ảnh", "Infographic", "Longform"]
+      - { label: "Đánh dấu là Bài mẫu", name: bai_mau, widget: boolean, default: false, hint: "Bài mẫu hiện nhãn 'Bài mẫu'. Bài thật để tắt." }
+      - { label: "Nội dung", name: body, widget: markdown, hint: "Dùng Tiêu đề 2 cho tiêu đề phụ, Trích dẫn cho câu nói nổi bật." }
+
+  - name: cai_dat
+    label: Cài đặt
+    editor: { preview: false }
+    files:
+      - name: toa_soan
+        label: Thông tin tòa soạn & trang chủ
+        file: data/site.json
+        fields:
+          - { label: "Tên báo", name: ten_bao, widget: string }
+          - { label: "Khẩu hiệu", name: khau_hieu, widget: string, required: false }
+          - { label: "Logo", name: logo, widget: image }
+          - { label: "Thời tiết (dòng chữ trên cùng)", name: thoi_tiet, widget: string, required: false }
+          - { label: "Cơ quan chủ quản", name: co_quan_chu_quan, widget: string, required: false }
+          - { label: "Người chịu trách nhiệm nội dung", name: nguoi_chiu_trach_nhiem, widget: string, required: false }
+          - { label: "Số giấy phép", name: giay_phep, widget: string, required: false }
+          - { label: "Địa chỉ tòa soạn", name: dia_chi, widget: string, required: false }
+          - { label: "Điện thoại / đường dây nóng", name: dien_thoai, widget: string, required: false }
+          - { label: "Điện thoại quảng cáo", name: quang_cao, widget: string, required: false }
+          - { label: "Email", name: email, widget: string, required: false }
+          - { label: "Link Facebook", name: facebook, widget: string, required: false }
+          - { label: "Link YouTube", name: youtube, widget: string, required: false }
+          - { label: "Link TikTok", name: tiktok, widget: string, required: false }
+          - { label: "Link Zalo", name: zalo, widget: string, required: false }
+          - { label: "Ghi chú cuối trang", name: ghi_chu_chan_trang, widget: string, required: false }
+          - { label: "Chủ đề nóng", name: chu_de_nong, widget: list, field: { label: "Chủ đề", name: chu_de, widget: string } }
+          - label: "Khung Nhật báo"
+            name: nhat_bao
+            widget: object
+            fields:
+              - { label: "Tiêu đề", name: tieu_de, widget: string }
+              - { label: "Mô tả", name: mo_ta, widget: string, required: false }
+              - { label: "Link báo in điện tử", name: lien_ket, widget: string, required: false }
+          - label: "Thăm dò ý kiến"
+            name: tham_do
+            widget: object
+            fields:
+              - { label: "Câu hỏi", name: cau_hoi, widget: string, required: false }
+              - { label: "Các lựa chọn", name: lua_chon, widget: list, field: { label: "Lựa chọn", name: lc, widget: string } }
+          - label: "Ảnh nền"
+            name: anh_nen
+            widget: object
+            fields:
+              - { label: "Đầu trang", name: dau_trang, widget: image, required: false }
+              - { label: "Multimedia", name: multimedia, widget: image, required: false }
+              - { label: "Ô đăng ký bản tin", name: ban_tin, widget: image, required: false }
+              - { label: "Chân trang", name: chan_trang, widget: image, required: false }
+          - label: "Việt Nam qua ống kính"
+            name: thu_vien_anh
+            widget: list
+            fields:
+              - { label: "Ảnh", name: anh, widget: image }
+              - { label: "Chú thích", name: chu_thich, widget: string }
+      - name: tai_chinh
+        label: Giá vàng · Tỷ giá · Chứng khoán
+        file: data/taichinh.json
+        fields:
+          - { label: "Ngày cập nhật", name: cap_nhat, widget: string }
+          - label: "Các bảng"
+            name: bang
+            widget: list
+            summary: "{{fields.ten}}"
+            fields:
+              - { label: "Tên tab", name: ten, widget: string }
+              - label: "Số nổi bật"
+                name: noi_bat
+                widget: object
+                fields:
+                  - { label: "Nhãn", name: nhan, widget: string }
+                  - { label: "Con số", name: so, widget: string }
+                  - { label: "Dòng phụ", name: phu, widget: string, required: false }
+                  - { label: "Xu hướng", name: xu_huong, widget: select, options: [{ label: "Tăng", value: tang }, { label: "Giảm", value: giam }, { label: "Không màu", value: khong }], default: khong }
+              - { label: "Tiêu đề 3 cột", name: cot, widget: list, field: { label: "Cột", name: cot, widget: string } }
+              - label: "Các dòng"
+                name: dong
+                widget: list
+                summary: "{{fields.a}} · {{fields.b}} · {{fields.c}}"
+                fields:
+                  - { label: "Cột 1", name: a, widget: string }
+                  - { label: "Cột 2", name: b, widget: string }
+                  - { label: "Cột 3", name: c, widget: string, required: false }
+                  - { label: "Xu hướng", name: xu_huong, widget: select, options: [{ label: "Tăng", value: tang }, { label: "Giảm", value: giam }, { label: "Không màu", value: khong }], default: khong }
+              - { label: "Ghi chú, nguồn", name: ghi_chu, widget: text, required: false }

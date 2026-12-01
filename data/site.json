@@ -1,0 +1,80 @@
+{
+  "ten_bao": "The Viet Times",
+  "khau_hieu": "Vietnam News & Insight",
+  "logo": "img/logo.png",
+  "thoi_tiet": "Hà Nội 18°C · Nhiều mây",
+  "co_quan_chu_quan": "The Viet Times",
+  "nguoi_chiu_trach_nhiem": "",
+  "giay_phep": "",
+  "dia_chi": "KĐT Vinhomes Ocean Park 1, Gia Lâm, Hà Nội",
+  "dien_thoai": "0977 033 868",
+  "email": "",
+  "quang_cao": "0977 033 868",
+  "facebook": "",
+  "youtube": "",
+  "tiktok": "",
+  "zalo": "",
+  "ghi_chu_chan_trang": "Tin bài hiện là nội dung mẫu.",
+  "chu_de_nong": [
+    "Mùa lũ miền Trung",
+    "Giá vàng",
+    "Tuyển sinh 2027",
+    "Xe điện",
+    "Lừa đảo",
+    "Tết Đinh Mùi"
+  ],
+  "nhat_bao": {
+    "tieu_de": "Nhật báo hôm nay",
+    "mo_ta": "Đọc bản điện tử hoặc đặt báo in giao tận nhà.",
+    "lien_ket": ""
+  },
+  "tham_do": {
+    "cau_hoi": "Bạn dự định đón Tết Đinh Mùi 2027 ở đâu?",
+    "lua_chon": [
+      "Về quê sum họp gia đình",
+      "Ở lại thành phố",
+      "Đi du lịch trong nước",
+      "Du lịch nước ngoài"
+    ]
+  },
+  "anh_nen": {
+    "dau_trang": "https://images.pexels.com/photos/18008781/pexels-photo-18008781.jpeg?auto=compress&cs=tinysrgb&w=1800&h=500&fit=crop",
+    "multimedia": "https://images.pexels.com/photos/31227060/pexels-photo-31227060.jpeg?auto=compress&cs=tinysrgb&w=1800&h=1000&fit=crop",
+    "ban_tin": "https://images.pexels.com/photos/2421503/pexels-photo-2421503.jpeg?auto=compress&cs=tinysrgb&w=1800&h=600&fit=crop",
+    "chan_trang": "https://images.pexels.com/photos/35154841/pexels-photo-35154841.jpeg?auto=compress&cs=tinysrgb&w=1800&h=900&fit=crop"
+  },
+  "thu_vien_anh": [
+    {
+      "anh": "https://images.pexels.com/photos/40702195/pexels-photo-40702195.jpeg?auto=compress&cs=tinysrgb&w=900&h=1100&fit=crop",
+      "chu_thich": "Ruộng bậc thang Mù Cang Chải"
+    },
+    {
+      "anh": "https://images.pexels.com/photos/13008674/pexels-photo-13008674.jpeg?auto=compress&cs=tinysrgb&w=900&h=1100&fit=crop",
+      "chu_thich": "Vịnh Hạ Long lúc bình minh"
+    },
+    {
+      "anh": "https://images.pexels.com/photos/6711284/pexels-photo-6711284.jpeg?auto=compress&cs=tinysrgb&w=900&h=1100&fit=crop",
+      "chu_thich": "Gánh hoa trên phố Hội An"
+    },
+    {
+      "anh": "https://images.pexels.com/photos/27966525/pexels-photo-27966525.jpeg?auto=compress&cs=tinysrgb&w=900&h=1100&fit=crop",
+      "chu_thich": "Hoàng hôn Ninh Bình"
+    },
+    {
+      "anh": "https://images.pexels.com/photos/2132405/pexels-photo-2132405.jpeg?auto=compress&cs=tinysrgb&w=900&h=1100&fit=crop",
+      "chu_thich": "Xe trái cây giữa phố Hà Nội"
+    },
+    {
+      "anh": "https://images.pexels.com/photos/14021572/pexels-photo-14021572.jpeg?auto=compress&cs=tinysrgb&w=900&h=1100&fit=crop",
+      "chu_thich": "Thuyền nan trên sông nước miền Tây"
+    },
+    {
+      "anh": "https://images.pexels.com/photos/37634257/pexels-photo-37634257.jpeg?auto=compress&cs=tinysrgb&w=900&h=1100&fit=crop",
+      "chu_thich": "Hoàng hôn trên vịnh"
+    },
+    {
+      "anh": "https://images.pexels.com/photos/20224478/pexels-photo-20224478.jpeg?auto=compress&cs=tinysrgb&w=900&h=1100&fit=crop",
+      "chu_thich": "Chợ Bình Tây, TP.HCM"
+    }
+  ]
+}
