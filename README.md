@@ -42,7 +42,7 @@ Trang admin dùng tài khoản GitHub để đăng nhập. Netlify Identity và 
 
    Bấm **Register application**. Ghi lại **Client ID**, sau đó bấm **Generate a new client secret** và ghi lại **Client secret**.
 2. **Gắn vào Netlify.** Vào **Project configuration → Access & security → OAuth → Install provider**. Chọn **GitHub**, dán Client ID và Client secret, rồi bấm **Install**.
-3. Mở `https://theviettimes.netlify.app/admin/` và bấm **Đăng nhập bằng GitHub**.
+3. Mở `https://theviettimes.com/admin/` và bấm **Đăng nhập bằng GitHub**.
 
 **Cho phóng viên khác cùng viết bài:** trong kho GitHub vào **Settings → Collaborators → Add people** và mời tài khoản GitHub của họ với quyền **Write**.
 

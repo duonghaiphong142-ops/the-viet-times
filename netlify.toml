@@ -10,3 +10,16 @@
   for = "/data/*"
   [headers.values]
     Cache-Control = "public, max-age=0, must-revalidate"
+
+# Chuyển mọi truy cập từ địa chỉ Netlify cũ và www sang tên miền chính
+[[redirects]]
+  from = "https://theviettimes.netlify.app/*"
+  to = "https://theviettimes.com/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.theviettimes.com/*"
+  to = "https://theviettimes.com/:splat"
+  status = 301
+  force = true
