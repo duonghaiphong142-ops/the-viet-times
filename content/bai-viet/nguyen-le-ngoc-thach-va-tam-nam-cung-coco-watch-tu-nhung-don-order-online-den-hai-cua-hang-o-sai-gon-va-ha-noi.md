@@ -9,9 +9,10 @@ sapo: >
 chuyen_muc: xa-hoi
 tac_gia: "Niki Tuấn Thanh "
 ngay: 2025-12-05T09:34:00+07:00
+anh: img/uploads/screenshot-2026-12-05-at-09.34.57.png
 tieu_diem: false
-phong_su: false
-goc_nhin: false
+phong_su: true
+goc_nhin: true
 multimedia: Không
 bai_mau: false
 ---
