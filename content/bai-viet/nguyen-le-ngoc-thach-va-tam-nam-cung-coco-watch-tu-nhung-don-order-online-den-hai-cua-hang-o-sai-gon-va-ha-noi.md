@@ -26,9 +26,7 @@ Trên fanpage của COCO WATCH, dòng chữ "Since 2018" được đặt ngay ph
 
 Bán hàng qua mạng ở thời điểm đó đòi hỏi nhiều kiên nhẫn. Người mua không được cầm sản phẩm trên tay, nên mọi thứ phụ thuộc vào hình ảnh thật, lời mô tả rõ ràng và sự phản hồi kịp thời. Một chiếc đồng hồ có thể đẹp trong ảnh nhưng không hợp cổ tay người đeo. Một màu mặt có thể khác đi dưới ánh đèn. Những chi tiết nhỏ ấy buộc người bán phải hiểu sản phẩm kỹ hơn, và cũng là bài học đầu tiên về niềm tin trong bán lẻ.
 
-Với anh Thạch, niềm tin không đến từ một chiến dịch lớn. Nó được tích lũy qua từng đơn hàng giao đúng, từng lần tư vấn đúng nhu cầu và từng khách hàng quay lại giới thiệu thêm bạn bè.
-
-
+> Với anh Thạch, niềm tin không đến từ một chiến dịch lớn. Nó được tích lũy qua từng đơn hàng giao đúng, từng lần tư vấn đúng nhu cầu và từng khách hàng quay lại giới thiệu thêm bạn bè.
 
 ![](img/uploads/screenshot-2026-12-05-at-09.37.32.png "Ảnh: Ảnh bìa fanpage COCO WATCH với dòng chữ \"coco order singapore\" và địa chỉ 1287/23 Ba Tháng Hai. Nguồn: Facebook COCO WATCH")
 
