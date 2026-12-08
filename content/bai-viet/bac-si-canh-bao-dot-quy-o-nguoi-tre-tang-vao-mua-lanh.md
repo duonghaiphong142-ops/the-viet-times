@@ -1,19 +1,20 @@
 ---
-title: "Bác sĩ cảnh báo đột quỵ ở người trẻ tăng vào mùa lạnh"
-sapo: "Thức khuya, hút thuốc và huyết áp cao không được kiểm soát là những yếu tố nguy cơ thường gặp ở bệnh nhân dưới 45 tuổi."
+title: Bác sĩ cảnh báo đột quỵ ở người trẻ tăng vào mùa lạnh
+sapo: Thức khuya, hút thuốc và huyết áp cao không được kiểm soát là những yếu tố
+  nguy cơ thường gặp ở bệnh nhân dưới 45 tuổi.
 chuyen_muc: suc-khoe
-chuyen_muc_con: "Khỏe đẹp"
-tac_gia: "Bích Ngọc"
+chuyen_muc_con: Khỏe đẹp
+tac_gia: Bích Ngọc
 ngay: 2026-12-01T12:11:00+07:00
-anh: "https://images.pexels.com/photos/39192371/pexels-photo-39192371.jpeg?auto=compress&cs=tinysrgb&w=1200&h=750&fit=crop"
+anh: https://images.pexels.com/photos/39192371/pexels-photo-39192371.jpeg?auto=compress&cs=tinysrgb&w=1200&h=750&fit=crop
 chu_thich_anh: "Ảnh minh họa · Nguồn: Pexels"
-anh_phu: "https://images.pexels.com/photos/4226119/pexels-photo-4226119.jpeg?auto=compress&cs=tinysrgb&w=1000&h=562&fit=crop"
+anh_phu: https://images.pexels.com/photos/4226119/pexels-photo-4226119.jpeg?auto=compress&cs=tinysrgb&w=1000&h=562&fit=crop
 chu_thich_anh_phu: "Ảnh minh họa · Nguồn: Pexels"
 tieu_diem: false
 phong_su: false
 goc_nhin: false
-multimedia: "Không"
-bai_mau: true
+multimedia: Không
+bai_mau: false
 ---
 Mùa đông đến, các bệnh viện tuyến cuối ghi nhận số ca đột quỵ tăng rõ rệt, trong đó đáng lo ngại là tỷ lệ bệnh nhân trẻ tuổi ngày càng nhiều. Theo các bác sĩ chuyên khoa thần kinh, nếu trước đây đột quỵ chủ yếu gặp ở người trên 60 tuổi, thì nay không hiếm trường hợp bệnh nhân chỉ mới ngoài 30, thậm chí dưới 30 tuổi.
 
