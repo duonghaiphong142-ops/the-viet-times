@@ -1,19 +1,20 @@
 ---
-title: "AI giúp cảnh báo sạt lở đất sớm hơn nhiều giờ"
-sapo: "Mô hình kết hợp dữ liệu mưa, độ ẩm đất và ảnh vệ tinh, đang được thử nghiệm tại một số tỉnh miền núi phía Bắc."
+title: AI giúp cảnh báo sạt lở đất sớm hơn nhiều giờ
+sapo: Mô hình kết hợp dữ liệu mưa, độ ẩm đất và ảnh vệ tinh, đang được thử
+  nghiệm tại một số tỉnh miền núi phía Bắc.
 chuyen_muc: khoa-hoc
-chuyen_muc_con: "Vũ trụ"
-tac_gia: "Đức Trí"
+chuyen_muc_con: Vũ trụ
+tac_gia: Đức Trí
 ngay: 2026-12-01T08:44:00+07:00
-anh: "https://images.pexels.com/photos/40413662/pexels-photo-40413662.jpeg?auto=compress&cs=tinysrgb&w=1200&h=750&fit=crop"
-chu_thich_anh: "Ảnh minh họa · Nguồn: Pexels"
-anh_phu: "https://images.pexels.com/photos/37436411/pexels-photo-37436411.jpeg?auto=compress&cs=tinysrgb&w=1000&h=562&fit=crop"
+anh: https://images.pexels.com/photos/40413662/pexels-photo-40413662.jpeg?auto=compress&cs=tinysrgb&w=1200&h=750&fit=crop
+chu_thich_anh: "Ảnh minh họa "
+anh_phu: https://images.pexels.com/photos/37436411/pexels-photo-37436411.jpeg?auto=compress&cs=tinysrgb&w=1000&h=562&fit=crop
 chu_thich_anh_phu: "Ảnh minh họa · Nguồn: Pexels"
 tieu_diem: false
 phong_su: false
 goc_nhin: false
-multimedia: "Không"
-bai_mau: true
+multimedia: Không
+bai_mau: false
 ---
 Sạt lở đất là một trong những loại hình thiên tai gây thiệt hại nặng nề nhất ở các tỉnh miền núi phía Bắc mỗi mùa mưa bão. Mới đây, một nhóm nghiên cứu đã phát triển mô hình trí tuệ nhân tạo có khả năng cảnh báo sạt lở đất sớm hơn so với các phương pháp truyền thống nhiều giờ. Mô hình đang được thử nghiệm tại một số tỉnh miền núi, mở ra hy vọng giảm thiểu thiệt hại về người và tài sản.
 
