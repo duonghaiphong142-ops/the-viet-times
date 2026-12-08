@@ -22,7 +22,7 @@ Khi nhắc đến livestream, người ta thường nghĩ đến gương mặt t
 
 ![](img/uploads/screenshot-2026-12-08-at-10.55.45.png)
 
-Hà Lê Bình An, sinh năm 1996 và sống tại TP.HCM, là một người như vậy. Trên TikTok, dòng giới thiệu ngắn gọn "Tuyển idol live acc Mỹ" cho biết công việc chính của chị: tuyển chọn và đồng hành cùng các idol livestream hoạt động trên tài khoản khu vực Mỹ. Tại thời điểm khảo sát, kênh của chị có khoảng 10.300 người theo dõi, một con số khiêm tốn so với những gương mặt chị hỗ trợ, nhưng phù hợp với vai trò của người đứng phía sau.
+> Hà Lê Bình An, sinh năm 1996 và sống tại TP.HCM, là một người như vậy. Công việc chính của chị: tuyển chọn và đồng hành cùng các idol livestream hoạt động trên tài khoản khu vực Mỹ. Tại thời điểm khảo sát, kênh của chị có khoảng 10.300 người theo dõi, một con số khiêm tốn so với những gương mặt chị hỗ trợ, nhưng phù hợp với vai trò của người đứng phía sau.
 
 ## **Mỗi idol là một câu chuyện riêng**
 
