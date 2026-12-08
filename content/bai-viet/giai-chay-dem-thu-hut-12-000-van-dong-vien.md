@@ -1,19 +1,20 @@
 ---
-title: "Giải chạy đêm thu hút 12.000 vận động viên"
-sapo: "Đường chạy đi qua phố cổ và quanh hồ, ban tổ chức bố trí trạm nước mỗi hai cây số và đội y tế cơ động."
+title: Giải chạy đêm thu hút 12.000 vận động viên
+sapo: Đường chạy đi qua phố cổ và quanh hồ, ban tổ chức bố trí trạm nước mỗi hai
+  cây số và đội y tế cơ động.
 chuyen_muc: the-thao
-chuyen_muc_con: "Golf"
-tac_gia: "Tiến Đạt"
+chuyen_muc_con: Golf
+tac_gia: Tiến Đạt
 ngay: 2026-12-01T13:41:00+07:00
-anh: "https://images.pexels.com/photos/38674857/pexels-photo-38674857.jpeg?auto=compress&cs=tinysrgb&w=1200&h=750&fit=crop"
-chu_thich_anh: "Ảnh minh họa · Nguồn: Pexels"
-anh_phu: "https://images.pexels.com/photos/38693127/pexels-photo-38693127.jpeg?auto=compress&cs=tinysrgb&w=1000&h=562&fit=crop"
+anh: https://images.pexels.com/photos/38674857/pexels-photo-38674857.jpeg?auto=compress&cs=tinysrgb&w=1200&h=750&fit=crop
+chu_thich_anh: "Ảnh minh họa "
+anh_phu: https://images.pexels.com/photos/38693127/pexels-photo-38693127.jpeg?auto=compress&cs=tinysrgb&w=1000&h=562&fit=crop
 chu_thich_anh_phu: "Ảnh minh họa · Nguồn: Pexels"
 tieu_diem: false
 phong_su: false
 goc_nhin: false
-multimedia: "Video"
-bai_mau: true
+multimedia: Video
+bai_mau: false
 ---
 Đêm thứ bảy, các tuyến phố trung tâm bừng sáng với hàng nghìn ánh đèn đeo trán của các vận động viên tham gia giải chạy đêm thường niên. Năm nay, giải thu hút khoảng 12.000 người tham gia, con số cao nhất từ trước đến nay. Đường chạy đi qua những con phố cổ kính, vòng quanh hồ và những đại lộ rợp bóng cây, mang đến trải nghiệm độc đáo cho người chạy.
 
