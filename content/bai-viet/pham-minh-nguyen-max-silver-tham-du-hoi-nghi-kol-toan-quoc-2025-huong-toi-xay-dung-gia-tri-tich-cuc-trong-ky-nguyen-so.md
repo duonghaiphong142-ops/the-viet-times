@@ -19,11 +19,11 @@ bai_mau: false
 
 ## Kết nối cộng đồng sáng tạo nội dung trên toàn quốc
 
-Ngày 18/8/2025, tại Hà Nội, Hiệp hội An ninh mạng quốc gia phối hợp với Cục An ninh mạng và Phòng, chống tội phạm sử dụng công nghệ cao (A05), Bộ Công an tổ chức Hội nghị “KOL với kỷ nguyên vươn mình của dân tộc” (KOL Summit 2025).
-
-Là sự kiện quy mô quốc gia lần đầu tiên được tổ chức tại Việt Nam, hội nghị thu hút gần 300 KOL tiêu biểu đến từ 34 tỉnh, thành phố, cùng đại diện các cơ quan quản lý, doanh nghiệp, nền tảng công nghệ và cơ quan báo chí.
-
-Chương trình còn quy tụ nhiều gương mặt được công chúng quan tâm như ca sĩ Tùng Dương, rapper Đen Vâu, Hoa hậu Bảo Ngọc, Hoa hậu Thanh Thủy, MC Khánh Vy và nhiều nhà sáng tạo nội dung thuộc các lĩnh vực khác nhau.
+> Ngày 18/8/2025, tại Hà Nội, Hiệp hội An ninh mạng quốc gia phối hợp với Cục An ninh mạng và Phòng, chống tội phạm sử dụng công nghệ cao (A05), Bộ Công an tổ chức Hội nghị “KOL với kỷ nguyên vươn mình của dân tộc” (KOL Summit 2025).
+>
+> Là sự kiện quy mô quốc gia lần đầu tiên được tổ chức tại Việt Nam, hội nghị thu hút gần 300 KOL tiêu biểu đến từ 34 tỉnh, thành phố, cùng đại diện các cơ quan quản lý, doanh nghiệp, nền tảng công nghệ và cơ quan báo chí.
+>
+> Chương trình còn quy tụ nhiều gương mặt được công chúng quan tâm như ca sĩ Tùng Dương, rapper Đen Vâu, Hoa hậu Bảo Ngọc, Hoa hậu Thanh Thủy, MC Khánh Vy và nhiều nhà sáng tạo nội dung thuộc các lĩnh vực khác nhau.
 
 Trong không gian kết nối ấy, việc tham dự hội nghị mang đến cho Phạm Minh Nguyên, được biết đến với tên gọi Max Silver, cơ hội tiếp cận những góc nhìn mới về vai trò và trách nhiệm của người có sức ảnh hưởng trong xã hội hiện đại.
 
@@ -35,11 +35,7 @@ Sự phát triển mạnh mẽ của mạng xã hội đang mở ra nhiều cơ 
 
 Tuy nhiên, đi cùng với cơ hội là những yêu cầu ngày càng cao về tính chính xác của thông tin, chuẩn mực ứng xử và trách nhiệm đối với người theo dõi.
 
- 
-
 ![](img/uploads/6e9ff9a3-850f-4047-824a-fe05bb6ec553.png)
-
-
 
 Đây cũng là nội dung trọng tâm được đề cập tại KOL Summit 2025, thông qua thông điệp đề cao trách nhiệm của người có sức ảnh hưởng và những giá trị thực chất thay vì chạy theo các chỉ số tương tác trên mạng xã hội.
 
