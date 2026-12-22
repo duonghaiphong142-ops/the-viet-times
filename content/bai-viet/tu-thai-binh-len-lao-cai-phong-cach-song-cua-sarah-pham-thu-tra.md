@@ -6,7 +6,7 @@ sapo: Sinh ra ở vùng đồng bằng Thái Bình, hiện sống giữa núi r�
   và tinh thần cân bằng của một người theo đuổi yoga.
 chuyen_muc: xa-hoi
 tac_gia: PV
-ngay: 2026-12-22T12:02:00+07:00
+ngay: 2025-12-22T12:02:00+07:00
 anh: img/uploads/sarah-pham-thai-binh-lao-cai-1.jpg
 chu_thich_anh: "Phạm Thị Thu Trà (Sarah Phạm). (Ảnh: NVCC)"
 tieu_diem: false
