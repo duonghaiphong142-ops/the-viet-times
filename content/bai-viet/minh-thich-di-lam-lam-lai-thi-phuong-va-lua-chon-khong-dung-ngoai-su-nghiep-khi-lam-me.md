@@ -8,13 +8,13 @@ sapo: "Với nhiều phụ nữ, sinh con thứ hai thường đi kèm một câ
 chuyen_muc: gioi-tre
 tac_gia: PV
 ngay: 2026-12-27T02:25:00+07:00
-anh: img/uploads/lai-thi-phuong-thich-di-lam-1.jpg
+anh: img/uploads/45d05c94-263f-40b4-91c0-279eb4c26940.png
 chu_thich_anh: "Chị Lại Thị Phương (bên trái) trong một buổi ghi hình chia sẻ
   cùng khách mời. (Ảnh: NVCC)"
-tieu_diem: false
-phong_su: false
+tieu_diem: true
+phong_su: true
 goc_nhin: false
-multimedia: Không
+multimedia: Ảnh
 bai_mau: false
 ---
 ## Đi làm để có thêm năng lượng
