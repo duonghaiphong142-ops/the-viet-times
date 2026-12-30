@@ -8,7 +8,7 @@ sapo: Chở hàng cồng kềnh, dàn hàng ngang, dừng xe giữa đường ha
 chuyen_muc: xe
 tac_gia: PV
 ngay: 2026-12-30T12:54:00+07:00
-anh: img/uploads/xe-biet-noi-b2-1.jpg
+anh: img/uploads/xe-biet-noi-b2-1-bia.jpg
 chu_thich_anh: "Chị Phùng Thị Ngọc Quyên trong một chuyến du xuân. (Ảnh: NVCC)"
 tieu_diem: false
 phong_su: false
